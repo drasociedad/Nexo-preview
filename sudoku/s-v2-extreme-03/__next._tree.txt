@@ -1,5 +1,5 @@
-:HL["/Nexo-preview/_next/static/css/82f3925f3ac445dc.css","style"]
+:HL["/Nexo-preview/_next/static/css/9bea79342d19d248.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"id","t":"d","k":"s-v2-extreme-03","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"sudoku","h":262240,"c":"$Q2"}]]
-0:{"b":"DM1XqYR3qpkTRs3h0ZKjH","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"F-nR8H9n7xarLWp3FIGQG","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

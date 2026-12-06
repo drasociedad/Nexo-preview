@@ -1,6 +1,8 @@
 {
-  "sourceCommit": "8c1e8b50bd43f9deeb1433e31e719a000d439e1f",
+  "sourceCommit": "efe5ae67e000d7560d17491424e7d4f5c4916f9e",
   "basePath": "/Nexo-preview",
   "games": 5,
-  "activeLevels": 240
+  "activeLevels": 240,
+  "patchesCatalog": "v3",
+  "trazoCatalog": "v3"
 }
