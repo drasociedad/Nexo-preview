@@ -1,0 +1,4 @@
+:HL["/Nexo-preview/_next/static/css/82f3925f3ac445dc.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"DM1XqYR3qpkTRs3h0ZKjH","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
