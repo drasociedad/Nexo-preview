@@ -1,0 +1,5 @@
+:HL["/Nexo-preview/_next/static/css/9bea79342d19d248.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"id","t":"d","k":"patches-v3-facil-a3358d1f0069","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"patches","h":262240,"c":"$Q2"}]]
+0:{"b":"rChHoR7kbKtvRYXRp0KS3","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
