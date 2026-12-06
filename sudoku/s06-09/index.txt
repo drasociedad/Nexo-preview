@@ -1,0 +1,34 @@
+1:"$Sreact.fragment"
+2:I[7121,[],""]
+3:"static/chunks/app/error-6b13b1c9b252d702.js"
+4:I[7267,["39","$3"],"default"]
+5:I[4581,[],""]
+6:"static/chunks/500-4af1453abe7ff604.js"
+7:"static/chunks/40-4ae5095a54763cf4.js"
+8:"static/chunks/582-2e788fc48e4c47e7.js"
+9:"static/chunks/288-30f8972d1544a151.js"
+a:"static/chunks/app/sudoku/%5Bid%5D/page-311b61b512253b79.js"
+b:I[8500,["500","$6","40","$7","582","$8","288","$9","764","$a"],""]
+c:"static/chunks/app/layout-7d2499636a33b5c8.js"
+d:I[8017,["177","$c"],"StorageNotice"]
+13:I[484,[],"OutletBoundary"]
+14:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[484,[],"$16"]
+19:"MetadataBoundary"
+1a:I[484,[],"$19"]
+1c:I[7123,[],"default",1]
+:HL["/Nexo-preview/_next/static/css/82f3925f3ac445dc.css","style"]
+f:X
+11:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L12",null,["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":false,"v":null}}]]
+10:[["children",{"s":{"n":"id","t":"d","k":"s06-09","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
+e:[["children",{"s":"sudoku","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
+0:{"P":null,"c":["","sudoku","s06-09",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Nexo-preview/_next/static/css/82f3925f3ac445dc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"es","className":"h-full antialiased","children":["$","body",null,{"className":"min-h-full","children":[["$","$L2",null,{"parallelRouterKey":"children","error":"$4","errorStyles":[],"errorScripts":null,"template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"nexo-hub justify-center","children":[["$","p",null,{"className":"text-sm font-medium text-[#2563eb]","children":"Nexo"}],["$","h1",null,{"className":"text-3xl font-semibold text-[#122138]","children":"Esa página no está"}],["$","p",null,{"className":"text-base leading-7 text-[#66758b]","children":"El enlace no corresponde a ningún tablero. Los cinco juegos siguen en Nexo."}],["$","$Lb",null,{"href":"/","className":"nexo-button","children":"Volver a Nexo"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":"$L18"}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":"$L1b"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1c",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"DM1XqYR3qpkTRs3h0ZKjH"}
+1d:"SudokuPlayScreen"
+1e:I[4005,["500","$6","40","$7","582","$8","288","$9","764","$a"],"$1d"]
+f:C
+12:["$","$L1e",null,{"puzzle":{"id":"s06-09","title":"Segunda casa","difficulty":"media","givens":[[0,0,0,5,2,4],[2,4,0,1,6,3],[3,0,0,6,0,0],[0,0,4,3,1,0],[4,0,3,0,5,0],[0,2,0,0,3,0]]}}]
+18:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]
+1f:I[6869,[],"IconMark"]
+15:null
+1b:[["$","title","0",{"children":"Nexo"}],["$","meta","1",{"name":"description","content":"Cinco juegos: Soles y lunas, Patches, Coronas, Sudoku y Trazo. Un toque y estás dentro."}],["$","meta","2",{"name":"application-name","content":"Nexo"}],["$","link","3",{"rel":"manifest","href":"/Nexo-preview/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","4",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","5",{"name":"apple-mobile-web-app-title","content":"Nexo"}],["$","meta","6",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","7",{"rel":"icon","href":"/Nexo-preview/icon.svg?8bacaa6deebf809f","type":"image/svg+xml","sizes":"any"}],["$","$L1f","8",{}]]
