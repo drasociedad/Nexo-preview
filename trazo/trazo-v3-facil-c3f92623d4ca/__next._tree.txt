@@ -1,5 +1,5 @@
-:HL["/Nexo-preview/_next/static/css/a6549edd565dfb98.css","style"]
+:HL["/Nexo-preview/_next/static/css/c1fc4db8a949b699.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"id","t":"d","k":"trazo-v3-facil-c3f92623d4ca","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"trazo","h":262240,"c":"$Q2"}]]
-0:{"b":"eFgkV56YwhJrabPmpTDuh","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"MZzrdmay_4el-zLowYwR-","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

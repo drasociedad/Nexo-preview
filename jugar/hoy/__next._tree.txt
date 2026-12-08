@@ -1,5 +1,5 @@
-:HL["/Nexo-preview/_next/static/css/a6549edd565dfb98.css","style"]
+:HL["/Nexo-preview/_next/static/css/c1fc4db8a949b699.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"hoy","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"jugar","h":96,"c":"$Q2"}]]
-0:{"b":"eFgkV56YwhJrabPmpTDuh","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"MZzrdmay_4el-zLowYwR-","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
